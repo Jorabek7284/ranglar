@@ -1,0 +1,43 @@
+.ota{
+    width: 300px;
+    height: 200px;
+    /* border: 1px solid black; */
+    margin: auto;
+}
+.qizil{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: red;
+}
+.yashil{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: green;
+}
+.kok{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: blue;
+}
+.sariq{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: yellow;
+}
+.rang{
+    display: flex;
+    justify-content: space-around;
+}
+.oq{
+    width: 70px;
+    height: 70px;
+    border-radius: 10%;
+    /* border: 1px solid black; */
+    background-color: white;
+    margin: auto;
+    margin-top: 30px;
+}
